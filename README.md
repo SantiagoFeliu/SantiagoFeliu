@@ -1,6 +1,8 @@
 # Santiago Feliú
 
-**AI Automation & Integration Specialist** | Python · n8n · FastAPI · MCP · Local AI
+**AI Automation & Integration Specialist | AI Systems Integrator**
+
+Business Process Automation · AI Agents · LLM Evaluation (HITL) · Python · n8n · FastAPI · MCP · Local AI
 
 I build operational AI systems and integration tools with a reliability-first discipline. More than two decades in safety-critical operations shape how I investigate problems, learn unfamiliar technologies, integrate systems and verify outcomes.
 
@@ -70,6 +72,8 @@ The work shown here demonstrates:
 
 ## Technical focus
 
+- **AI systems integration & business automation:** API and MCP integration, AI agent orchestration, local and remote LLM integration, business workflow automation and human-in-the-loop evaluation
+
 - **Automation & integration:** Python, n8n, REST APIs, webhooks, JSON workflows
 - **Local AI:** Ollama, RAG, FAISS, knowledge graphs, MCP-oriented architecture
 - **Infrastructure:** Linux, Docker, PostgreSQL, system services, operational troubleshooting
@@ -93,6 +97,8 @@ No private workflows, datasets, credentials, internal topology, or production me
 
 **Open to remote roles** in:
 - AI Automation & Integration Specialist
+- AI Systems Integrator
+- Business Automation Consultant
 - Workflow Integration Specialist
 - Python Automation / Integration Specialist
 - AI Operations Specialist
