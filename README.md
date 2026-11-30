@@ -4,7 +4,7 @@
 
 Business Process Automation · AI Agents · LLM Evaluation (HITL) · Python · n8n · FastAPI · MCP · Local AI
 
-I build operational AI systems and integration tools with a reliability-first discipline. More than two decades in safety-critical operations shape how I investigate problems, learn unfamiliar technologies, integrate systems and verify outcomes.
+I integrate AI systems, APIs, AI agents and business workflows to build reliable, traceable and verifiable automation solutions. I build operational AI systems and integration tools with a reliability-first discipline. More than two decades in safety-critical operations shape how I investigate problems, learn unfamiliar technologies, integrate systems and verify outcomes.
 
 [LinkedIn](https://www.linkedin.com/in/santiagofeli%C3%BA) · [GitHub](https://github.com/SantiagoFeliu)
 
