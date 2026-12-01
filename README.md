@@ -4,7 +4,7 @@
 
 Business Process Automation · AI Agents · LLM Evaluation (HITL) · Python · n8n · FastAPI · MCP · Local AI
 
-I integrate AI systems, APIs, AI agents and business workflows to build reliable, traceable and verifiable automation solutions. I build operational AI systems and integration tools with a reliability-first discipline. More than two decades in safety-critical operations shape how I investigate problems, learn unfamiliar technologies, integrate systems and verify outcomes.
+I build and integrate AI agents, APIs and business workflows with a focus on reliability, traceability and verifiable outcomes. More than two decades in safety-critical operations shape how I investigate problems, learn unfamiliar technologies, integrate systems and verify outcomes.
 
 [LinkedIn](https://www.linkedin.com/in/santiagofeli%C3%BA) · [GitHub](https://github.com/SantiagoFeliu)
 
@@ -34,11 +34,19 @@ When an approach fails, I trace the failure to its assumptions, interfaces and d
 
 ---
 
-## Selected work
+## Featured projects
+
+- **[LeadFlow Automation](https://github.com/SantiagoFeliu/ai-powered-lead-automation)** — local-first B2B lead processing with human approval.
+- **[n8n Resilient Integrations](https://github.com/SantiagoFeliu/n8n-resilient-integrations)** — reusable synthetic webhook workflows with bounded retries and recovery.
+- **[Cognee Persistent Memory Stack](https://github.com/SantiagoFeliu/cognee-persistent-memory-stack)** — reference architecture for auditable agent memory.
+
+Explore the projects, try the examples and share feedback through GitHub issues where available. If a repository helps your work, consider starring it.
+
+## Project catalog
 
 | Project | Evidence | Type |
 | --- | --- | --- |
-| [LeadFlow Automation](https://github.com/SantiagoFeliu/ai-powered-lead-automation) | Local-first validated import, atomic deduplication, deterministic and real Ollama scoring, strict response validation, expiring human approvals, audit trail, and synthetic demo | Secure B2B lead workflow foundation |
+| [LeadFlow Automation](https://github.com/SantiagoFeliu/ai-powered-lead-automation) | Local import, deduplication, deterministic scoring, optional Ollama classification, human approval and synthetic demo | B2B workflow implementation |
 | [n8n Resilient Integrations](https://github.com/SantiagoFeliu/n8n-resilient-integrations) | Importable synthetic n8n webhook examples, HTTP status contracts and documented limitations | Tested portfolio examples |
 | [Agent Memory Lab](https://github.com/SantiagoFeliu/agent-memory-lab) | Historical design exploration: MemPalace, Graphiti, FalkorDB, SQLite, Python and MCP; synthetic examples | Documented case study |
 | [Cognee Persistent Memory Stack](https://github.com/SantiagoFeliu/cognee-persistent-memory-stack) | Ingestion lifecycle, hashing, backup, verification, recovery and local-first security | Reference architecture |
