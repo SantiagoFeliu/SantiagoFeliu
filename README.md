@@ -38,6 +38,7 @@ When an approach fails, I trace the failure to its assumptions, interfaces and d
 
 | Project | Evidence | Type |
 | --- | --- | --- |
+| [LeadFlow Automation](https://github.com/SantiagoFeliu/ai-powered-lead-automation) | Local-first validated import, deduplication, transparent scoring, audit trail, human approval records, and synthetic demo | Secure B2B lead workflow foundation |
 | [n8n Resilient Integrations](https://github.com/SantiagoFeliu/n8n-resilient-integrations) | Importable synthetic n8n webhook examples, HTTP status contracts and documented limitations | Tested portfolio examples |
 | [Agent Memory Lab](https://github.com/SantiagoFeliu/agent-memory-lab) | Historical design exploration: MemPalace, Graphiti, FalkorDB, SQLite, Python and MCP; synthetic examples | Documented case study |
 | [Cognee Persistent Memory Stack](https://github.com/SantiagoFeliu/cognee-persistent-memory-stack) | Ingestion lifecycle, hashing, backup, verification, recovery and local-first security | Reference architecture |
