@@ -1,6 +1,6 @@
 # Santiago Feliú
 
-**AI Automation & Integration Specialist | AI Systems Integrator**
+**AI Systems Integrator | AI Automation & Integration Specialist**
 
 Business Process Automation · AI Agents · LLM Evaluation (HITL) · Python · n8n · FastAPI · MCP · Local AI
 
